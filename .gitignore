@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# Private — never commit or upload
+blessings-private-key.pem
+blessings-export.csv
+blessings-backup.json
